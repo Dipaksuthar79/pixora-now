@@ -1,0 +1,103 @@
+
+/* Global Reset and Typography */
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Glassmorphism Navigation */
+.glass-nav {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Hero Section with Enhanced Parallax */
+.parallax-container {
+    perspective: 1px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.hero-bg {
+    background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Fallback parallax for desktop */
+    transform: translateZ(-1px) scale(2);
+    z-index: -1;
+}
+
+@media (max-width: 768px) {
+    .hero-bg {
+        background-attachment: scroll;
+        transform: none;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Accordion Logic Styles - Refined for "Show on Touch" */
+.accordion-content {
+    display: block; /* Kept block but controlled by height and visibility */
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease, padding 0.4s ease;
+    overflow: hidden;
+    visibility: hidden;
+}
+
+/* When the service-item has the .active class added via JS */
+.service-item.active .accordion-content {
+    max-height: 2500px; /* High enough to contain pricing cards comfortably */
+    opacity: 1;
+    visibility: visible;
+    padding-bottom: 20px;
+}
+
+.service-item.active {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+    background-color: #fafafa;
+    border-color: #3D5A35;
+}
+
+.service-item.active .chevron {
+    transform: rotate(180deg);
+}
+
+.service-item .accordion-trigger {
+    transition: background-color 0.3s ease;
+}
+
+.service-item .accordion-trigger:hover {
+    background-color: rgba(61, 90, 53, 0.03);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #3D5A35;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #2d4327;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-padding-top: 80px;
+}

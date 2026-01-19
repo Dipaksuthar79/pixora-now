@@ -1,0 +1,576 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixora Now | Premium Digital Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+</head>
+<body class="bg-white text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-extrabold tracking-tight text-[#3D5A35]">
+                        Pixora Now<span class="text-gray-900">.</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-sm font-medium text-gray-700 hover:text-[#3D5A35] transition-colors">Services</a>
+                    <a href="#work" class="text-sm font-medium text-gray-700 hover:text-[#3D5A35] transition-colors">Work</a>
+                    <a href="#team" class="text-sm font-medium text-gray-700 hover:text-[#3D5A35] transition-colors">Team</a>
+                    <a href="#contact" class="px-6 py-2 bg-[#3D5A35] text-white rounded-full text-sm font-semibold hover:bg-[#2d4327] transition-all">
+                        Get Started
+                    </a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-gray-700 hover:text-[#3D5A35]">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 px-4 py-6 space-y-4 shadow-lg">
+            <a href="#services" class="block text-gray-700 font-medium">Services</a>
+            <a href="#work" class="block text-gray-700 font-medium">Work</a>
+            <a href="#team" class="block text-gray-700 font-medium">Team</a>
+            <a href="#contact" class="block px-6 py-2 bg-[#3D5A35] text-white rounded-full text-center font-semibold">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Parallax Effect -->
+    <section class="relative h-screen min-h-[700px] flex items-center justify-center text-center px-4 overflow-hidden pt-20 parallax-container">
+        <div class="absolute inset-0 hero-bg z-0 scale-110"></div>
+        <div class="absolute inset-0 bg-black/30 z-1"></div>
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <div class="mb-6 inline-block px-4 py-1.5 bg-white/10 backdrop-blur-md rounded-full border border-white/20 text-white text-xs font-bold uppercase tracking-widest animate-fade-in">
+                The Future of Creative Strategy
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight drop-shadow-2xl">
+                We Design Digital Experiences That Actually Convert
+            </h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light leading-relaxed drop-shadow-lg">
+                Transform your vision into reality with Pixora Now. Our expert team specializes in high-performance web development, premium design, 3D CGI, and branding.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="px-8 py-4 bg-white text-[#3D5A35] rounded-full font-bold text-lg hover:bg-[#3D5A35] hover:text-white transition-all shadow-2xl">
+                    Explore Services
+                </a>
+                <a href="#contact" class="px-8 py-4 bg-transparent border-2 border-white text-white rounded-full font-bold text-lg hover:bg-white hover:text-[#3D5A35] transition-all">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white animate-bounce hidden md:block z-10">
+            <i class="fa-solid fa-arrow-down"></i>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Why Brands Choose Pixora Now</h2>
+                <p class="text-gray-600">Premium digital solutions for companies that demand excellence.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                    <div class="w-12 h-12 bg-[#3D5A35]/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#3D5A35] transition-colors">
+                        <i class="fa-solid fa-lightbulb text-[#3D5A35] group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Clarity-First UI/UX</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Designs that guide your users through a seamless journey.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                    <div class="w-12 h-12 bg-[#3D5A35]/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#3D5A35] transition-colors">
+                        <i class="fa-solid fa-code text-[#3D5A35] group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Engineering-Grade Dev</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Robust, scalable, and high-performance codebases.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                    <div class="w-12 h-12 bg-[#3D5A35]/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#3D5A35] transition-colors">
+                        <i class="fa-solid fa-chart-line text-[#3D5A35] group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Business-Driven Decisions</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Every pixel and line of code serves your business goals.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                    <div class="w-12 h-12 bg-[#3D5A35]/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#3D5A35] transition-colors">
+                        <i class="fa-solid fa-bolt text-[#3D5A35] group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Fast, Focused Delivery</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">No bloat, just pure value delivered on a strict timeline.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Accordion -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-gray-600 text-lg">Plans will only show when you click on a service category below.</p>
+            </div>
+
+            <div class="space-y-4" id="services-accordion">
+                <!-- Web Dev -->
+                <div class="service-item border rounded-2xl overflow-hidden transition-all duration-500" data-service="web-dev">
+                    <button class="w-full px-8 py-8 flex items-center justify-between text-left accordion-trigger group">
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-white bg-[#3D5A35] shadow-lg shadow-[#3D5A35]/30">
+                                <i class="fa-solid fa-code text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold group-hover:text-[#3D5A35] transition-colors">Web Development</h3>
+                                <p class="text-gray-500 text-sm hidden sm:block">Scalable and secure web solutions.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 text-gray-400 font-medium">
+                            <span class="text-xs uppercase tracking-widest hidden md:inline">View Plans</span>
+                            <i class="fa-solid fa-chevron-down transition-transform duration-500 chevron"></i>
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-8 pb-12 pt-4">
+                            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                                <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-sm hover:shadow-md transition-all">
+                                    <h4 class="text-xl font-bold mb-2">Basic</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$2,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#3D5A35] mr-2"></i>Up to 5 pages</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#3D5A35] mr-2"></i>Responsive design</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#3D5A35] mr-2"></i>Basic SEO setup</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-gray-900 text-white hover:bg-black transition-all">Choose Plan</button>
+                                </div>
+                                <div class="relative p-8 rounded-3xl border-2 border-[#3D5A35] bg-[#3D5A35]/5 scale-105 z-10 shadow-xl">
+                                    <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#3D5A35] text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">Most Popular</span>
+                                    <h4 class="text-xl font-bold mb-2">Standard</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$6,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#3D5A35] mr-2"></i>Up to 15 pages</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#3D5A35] mr-2"></i>Custom functionality</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#3D5A35] mr-2"></i>CMS integration</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-[#3D5A35] text-white hover:bg-[#2d4327] transition-all">Choose Plan</button>
+                                </div>
+                                <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-sm hover:shadow-md transition-all">
+                                    <h4 class="text-xl font-bold mb-2">Premium</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$14,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#3D5A35] mr-2"></i>Unlimited pages</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#3D5A35] mr-2"></i>Full E-commerce suite</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#3D5A35] mr-2"></i>Priority 24/7 support</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-gray-900 text-white hover:bg-black transition-all">Choose Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Design -->
+                <div class="service-item border rounded-2xl overflow-hidden transition-all duration-500" data-service="web-design">
+                    <button class="w-full px-8 py-8 flex items-center justify-between text-left accordion-trigger group">
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-white bg-[#9333ea] shadow-lg shadow-[#9333ea]/30">
+                                <i class="fa-solid fa-bezier-curve text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold group-hover:text-[#9333ea] transition-colors">Web Design</h3>
+                                <p class="text-gray-500 text-sm hidden sm:block">Visual storytelling that captivates.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 text-gray-400 font-medium">
+                            <span class="text-xs uppercase tracking-widest hidden md:inline">View Plans</span>
+                            <i class="fa-solid fa-chevron-down transition-transform duration-500 chevron"></i>
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-8 pb-12 pt-4">
+                            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                                 <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-sm">
+                                    <h4 class="text-xl font-bold mb-2">Basic</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$1,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#9333ea] mr-2"></i>Logo Identity</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#9333ea] mr-2"></i>Color Theory</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#9333ea] mr-2"></i>3 Key Wireframes</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-gray-900 text-white hover:bg-black transition-all">Choose Plan</button>
+                                </div>
+                                <div class="relative p-8 rounded-3xl border-2 border-[#9333ea] bg-[#9333ea]/5 scale-105 z-10 shadow-xl">
+                                    <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#9333ea] text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">Most Popular</span>
+                                    <h4 class="text-xl font-bold mb-2">Standard</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$4,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#9333ea] mr-2"></i>Full UI/UX Kit</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#9333ea] mr-2"></i>Interactive Prototype</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#9333ea] mr-2"></i>Design System</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-[#9333ea] text-white hover:bg-[#7e22ce] transition-all">Choose Plan</button>
+                                </div>
+                                <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-sm">
+                                    <h4 class="text-xl font-bold mb-2">Premium</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$9,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#9333ea] mr-2"></i>Full Brand Ecosystem</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#9333ea] mr-2"></i>Marketing Suite</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#9333ea] mr-2"></i>Strategic Consulting</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-gray-900 text-white hover:bg-black transition-all">Choose Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3D CGI -->
+                <div class="service-item border rounded-2xl overflow-hidden transition-all duration-500" data-service="cgi">
+                    <button class="w-full px-8 py-8 flex items-center justify-between text-left accordion-trigger group">
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-white bg-[#16a34a] shadow-lg shadow-[#16a34a]/30">
+                                <i class="fa-solid fa-cube text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold group-hover:text-[#16a34a] transition-colors">3D CGI</h3>
+                                <p class="text-gray-500 text-sm hidden sm:block">Immersive and realistic 3D content.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 text-gray-400 font-medium">
+                            <span class="text-xs uppercase tracking-widest hidden md:inline">View Plans</span>
+                            <i class="fa-solid fa-chevron-down transition-transform duration-500 chevron"></i>
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-8 pb-12 pt-4">
+                             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                                <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-sm">
+                                    <h4 class="text-xl font-bold mb-2">Basic</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$3,499</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#16a34a] mr-2"></i>3 High-res renders</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#16a34a] mr-2"></i>3D Product Modeling</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#16a34a] mr-2"></i>2 Revision rounds</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-gray-900 text-white hover:bg-black transition-all">Choose Plan</button>
+                                </div>
+                                <div class="relative p-8 rounded-3xl border-2 border-[#16a34a] bg-[#16a34a]/5 scale-105 z-10 shadow-xl">
+                                    <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#16a34a] text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">Most Popular</span>
+                                    <h4 class="text-xl font-bold mb-2">Standard</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$7,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#16a34a] mr-2"></i>10 Photorealistic renders</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#16a34a] mr-2"></i>Basic Motion Graphics</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#16a34a] mr-2"></i>Full Commercial Rights</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-[#16a34a] text-white hover:bg-[#15803d] transition-all">Choose Plan</button>
+                                </div>
+                                <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-sm">
+                                    <h4 class="text-xl font-bold mb-2">Premium</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$16,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#16a34a] mr-2"></i>Cinematic production</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#16a34a] mr-2"></i>VR/AR Interactive models</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#16a34a] mr-2"></i>Complex Simulations</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-gray-900 text-white hover:bg-black transition-all">Choose Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Branding -->
+                <div class="service-item border rounded-2xl overflow-hidden transition-all duration-500" data-service="branding">
+                    <button class="w-full px-8 py-8 flex items-center justify-between text-left accordion-trigger group">
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-white bg-[#f97316] shadow-lg shadow-[#f97316]/30">
+                                <i class="fa-solid fa-palette text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold group-hover:text-[#f97316] transition-colors">Branding</h3>
+                                <p class="text-gray-500 text-sm hidden sm:block">Unique identities for modern brands.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 text-gray-400 font-medium">
+                            <span class="text-xs uppercase tracking-widest hidden md:inline">View Plans</span>
+                            <i class="fa-solid fa-chevron-down transition-transform duration-500 chevron"></i>
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-8 pb-12 pt-4">
+                             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                                <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-sm">
+                                    <h4 class="text-xl font-bold mb-2">Basic</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$1,499</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#f97316] mr-2"></i>Logo Identity</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#f97316] mr-2"></i>Primary Typography</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#f97316] mr-2"></i>Brand Quick Guide</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-gray-900 text-white hover:bg-black transition-all">Choose Plan</button>
+                                </div>
+                                <div class="relative p-8 rounded-3xl border-2 border-[#f97316] bg-[#f97316]/5 scale-105 z-10 shadow-xl">
+                                    <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#f97316] text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">Most Popular</span>
+                                    <h4 class="text-xl font-bold mb-2">Standard</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$3,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#f97316] mr-2"></i>Full Visual Identity</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#f97316] mr-2"></i>Social Media Kit</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#f97316] mr-2"></i>Market Strategy</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-[#f97316] text-white hover:bg-[#c2410c] transition-all">Choose Plan</button>
+                                </div>
+                                <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-sm">
+                                    <h4 class="text-xl font-bold mb-2">Premium</h4>
+                                    <div class="mb-4"><span class="text-4xl font-extrabold">$8,999</span></div>
+                                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                                        <li><i class="fa-solid fa-circle-check text-[#f97316] mr-2"></i>Full Brand Ecosystem</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#f97316] mr-2"></i>Packaging & Print</li>
+                                        <li><i class="fa-solid fa-circle-check text-[#f97316] mr-2"></i>Annual Consulting</li>
+                                    </ul>
+                                    <button class="w-full py-4 rounded-xl font-bold bg-gray-900 text-white hover:bg-black transition-all">Choose Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="py-24 bg-gray-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div class="mb-6 md:mb-0">
+                    <h2 class="text-4xl font-extrabold mb-4">Selected Work</h2>
+                    <p class="text-gray-600">Explore our latest projects and see what we can create for you.</p>
+                </div>
+                <a href="#" class="flex items-center gap-2 font-bold text-[#3D5A35] hover:gap-4 transition-all group">
+                    View All Projects <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group relative bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=1000" alt="E-commerce" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8 text-white">
+                        <span class="text-xs font-bold uppercase tracking-widest mb-2 text-[#b0f2a4]">Mobile / Web Dev</span>
+                        <h3 class="text-2xl font-bold mb-2">E-commerce App</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed">High-speed retention-focused shopping experience.</p>
+                    </div>
+                </div>
+                <div class="group relative bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=1000" alt="Real Estate" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8 text-white">
+                        <span class="text-xs font-bold uppercase tracking-widest mb-2 text-[#b0f2a4]">Web Design</span>
+                        <h3 class="text-2xl font-bold mb-2">Real Estate Portal</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed">Modern property listing with immersive 3D views.</p>
+                    </div>
+                </div>
+                <div class="group relative bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551288049-bbbda536339a?auto=format&fit=crop&q=80&w=1000" alt="FinTech" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8 text-white">
+                        <span class="text-xs font-bold uppercase tracking-widest mb-2 text-[#b0f2a4]">Product Design</span>
+                        <h3 class="text-2xl font-bold mb-2">FinTech Dashboard</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed">Real-time financial analytics for modern startups.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<button onclick="testBackend()">Test Backend</button>
+
+    <!-- Team -->
+    <section id="team" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold mb-4">Meet Our Team</h2>
+                <p class="text-gray-600">Talented professionals dedicated to bringing your vision to life at Pixora Now.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-2xl overflow-hidden mb-6 grayscale hover:grayscale-0 transition-all duration-500 shadow-md hover:shadow-xl">
+                        <img src="Screenshot 2026-01-16 022507.png" alt="Sumit malviya" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <h3 class="text-xl font-bold">Sumit malviya</h3>
+                    <p class="text-[#3D5A35] font-medium text-sm">Creative Director</p>
+                </div>
+                <div class="group flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-2xl overflow-hidden mb-6 grayscale hover:grayscale-0 transition-all duration-500 shadow-md hover:shadow-xl">
+                        <img src="Screenshot 2026-01-16 021931.png" alt="Sujal malviya" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <h3 class="text-xl font-bold">Sujal malviya</h3>
+                    <p class="text-[#3D5A35] font-medium text-sm">Lead Designer</p>
+                </div>
+                <div class="group flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-2xl overflow-hidden mb-6 grayscale hover:grayscale-0 transition-all duration-500 shadow-md hover:shadow-xl">
+                        <img src="WhatsApp Image 2026-01-13 at 1.20.57 AM (1).jpeg" alt="Dipak suthar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <h3 class="text-xl font-bold">Dipak suthar</h3>
+                    <p class="text-[#3D5A35] font-medium text-sm">Senior Developer</p>
+                </div>
+                <div class="group flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-2xl overflow-hidden mb-6 grayscale hover:grayscale-0 transition-all duration-500 shadow-md hover:shadow-xl">
+                        <img src="WhatsApp Image 2026-01-13 at 1.20.57 AM.jpeg" alt="krishna kumar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <h3 class="text-xl font-bold">krishna kumar</h3>
+                    <p class="text-[#3D5A35] font-medium text-sm">3D CGI</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-[#3D5A35] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                <div>
+                    <h2 class="text-4xl font-extrabold mb-6">Let's Build Something Great</h2>
+                    <p class="text-gray-300 text-lg mb-10 leading-relaxed">
+                        Ready to take your brand to the next level? Our consultants are ready to discuss your unique project needs.
+                    </p>
+                    <div class="space-y-8">
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center"><i class="fa-solid fa-envelope text-xl"></i></div>
+                            <div><p class="text-gray-300 text-sm">Email</p><p class="text-xl font-bold">hello@pixoranow.agency</p></div>
+                        </div>
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center"><i class="fa-solid fa-phone text-xl"></i></div>
+                            <div><p class="text-gray-300 text-sm">Phone</p><p class="text-xl font-bold">+91 Pixora-Now</p></div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <div class="bg-white rounded-3xl p-8 md:p-12 text-gray-900 shadow-2xl">
+                    <form  action="https://sheetdb.io/api/v1/fby7d578yacp2" method="post">
+                        <input type="hidden" name="redirect" value="thank-you.html">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-sm font-bold text-gray-700">Full Name</label>
+                                <input type="text" name="name" required placeholder="name" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:border-[#3D5A35] transition-colors" />
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-sm font-bold text-gray-700">Email</label>
+                                <input type="email" name="email" required placeholder="pixoranow@example.com" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:border-[#3D5A35] transition-colors" />
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-sm font-bold text-gray-700">service</label>
+                                <input type="text" name="service" required placeholder="work" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:border-[#3D5A35] transition-colors" />
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-gray-700">Message</label>
+                            <textarea name="message" required rows="4" placeholder="Tell us about your goals..." class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none resize-none focus:border-[#3D5A35] transition-colors"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-[#3D5A35] text-white rounded-xl font-bold text-lg hover:bg-[#2d4327] transition-all shadow-xl shadow-[#3D5A35]/20">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <span class="text-2xl font-extrabold tracking-tight text-[#3D5A35] mb-6 block">Pixora Now<span class="text-gray-900">.</span></span>
+                    <p class="text-gray-500 text-sm leading-relaxed">Leading the charge in premium digital transformation since 2024. Your partner in creative excellence.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Services</h4>
+                    <ul class="space-y-4 text-gray-500 text-sm">
+                        <li><a href="#" class="hover:text-[#3D5A35] transition-colors">Web Development</a></li>
+                        <li><a href="#" class="hover:text-[#3D5A35] transition-colors">UI/UX Design</a></li>
+                        <li><a href="#" class="hover:text-[#3D5A35] transition-colors">3D Visualization</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Company</h4>
+                    <ul class="space-y-4 text-gray-500 text-sm">
+                        <li><a href="#" class="hover:text-[#3D5A35] transition-colors">About Pixora Now</a></li>
+                        <li><a href="#" class="hover:text-[#3D5A35] transition-colors">Client Cases</a></li>
+                        <li><a href="#" class="hover:text-[#3D5A35] transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Social</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center hover:bg-[#3D5A35] hover:text-white transition-all"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center hover:bg-[#3D5A35] hover:text-white transition-all"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t pt-8 text-center text-sm text-gray-400">
+                <p>© 2024 Pixora Now Digital Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
